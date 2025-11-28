@@ -1,0 +1,14 @@
+[
+    {
+        "id": "btn-cv",
+        "tag": "button",
+        "text": "Download CV",
+        "name": "download cv"
+    },
+    {
+        "id": "btn-connect",
+        "tag": "button",
+        "text": "Let Us Connect",
+        "name": "dhanush"
+    }
+]

@@ -1,0 +1,35 @@
+[
+    {
+        "id": "btn-cv",
+        "tag": "button",
+        "text": "Download CV",
+        "name": "cv"
+    },
+    {
+        "id": "btn-connect",
+        "tag": "button",
+        "text": "Let Us Connect",
+        "name": "connect"
+    },
+    {
+        "href": "https://resoluteaisoftware.in/",
+        "id": "a-resoluteai",
+        "tag": "a",
+        "text": "ResoluteAI Software\nWorking on data-driven solutions, digging into large datasets for insights,\r\n              and teaming up to improve machine learning models. Gaining hands-on\r\n              experience with data science tools and methods to help make better\r\n              decisions.",
+        "name": "company"
+    },
+    {
+        "href": "#home",
+        "id": "nav-a-9256f646",
+        "tag": "nav-a",
+        "text": "Home",
+        "name": "home"
+    },
+    {
+        "href": "#experience",
+        "id": "nav-a-6ca5863e",
+        "tag": "nav-a",
+        "text": "Experience",
+        "name": "experience"
+    }
+]
